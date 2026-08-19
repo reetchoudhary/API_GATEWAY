@@ -1,2 +1,4 @@
 .__pycache__
 .api_gateway\app\__pycache__
+api_gateway\app\__pycache__
+.pyc
